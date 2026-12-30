@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FIFTYTWO AI Lab · AI tools for game developers</title>
+  <meta name="description" content="Explore AI tools for game developers from FIFTYTWO. Use Ойын to localize Unity games from English and Russian into Kazakh.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="lab.css">
+</head>
+<body>
+  <header class="bar">
+    <div class="brand" lang="en"><img src="mark.svg" alt="" width="42" height="42">FIFTYTWO <span>AI Lab</span></div>
+    <a href="https://github.com/fiftytwo/ai-lab" lang="en" class="repo">GitHub
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+    </a>
+  </header>
+  <main>
+    <h1>AI tools <span>for game developers</span></h1>
+    <article class="project" aria-labelledby="oyyn">
+      <div class="copy">
+        <h2 id="oyyn"><img src="oyyn/oyyn.png" width="66" height="66" alt=""><span lang="kk">Ойын</span></h2>
+        <h3>Kazakh localization for Unity games</h3>
+        <p>Check placeholders, tags, and character limits in your browser. Use the Ойын agent in TypingMind to translate game text from English or Russian into Kazakh.</p>
+        <div class="links">
+          <a class="open" href="oyyn/" hreflang="ru"><span>Open <span lang="kk">Ойын</span></span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg>
+          </a>
+          <a href="oyyn/oyyn.json" download="oyyn.json" title="Download the Ойын agent for TypingMind as a JSON file">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+            Download agent
+          </a>
+        </div>
+      </div>
+      <section class="scene" aria-label="Game localization example showing the number of tries left">
+        <div class="hearts" aria-hidden="true">
+          <svg viewBox="0 0 45 11"><path id="heart" d="M1 1h1V0h3v1h1v1h1V1h1V0h3v1h1v1h1v3h-1v1h-1v1h-1v1H9v1H8v1H7v1H6v-1H5V9H4V8H3V7H2V6H1V5H0V2h1z"/><use href="#heart" x="16"/><use href="#heart" x="32"/></svg>
+        </div>
+        <fieldset>
+          <legend class="visually-hidden">Example language</legend>
+          <label><input type="radio" name="language" value="ru" aria-label="Russian"><span>RU</span></label>
+          <label><input type="radio" name="language" value="en" aria-label="English" checked><span>EN</span></label>
+          <label><input type="radio" name="language" value="kk" aria-label="Kazakh"><span>KK</span></label>
+        </fieldset>
+        <div class="caption" aria-live="polite">
+          <span lang="ru">Осталось <b>3</b> попытки</span>
+          <span lang="en"><b>3</b> tries left</span>
+          <span lang="kk"><b>3</b> әрекет қалды</span>
+        </div>
+      </section>
+    </article>
+  </main>
+</body>
+</html>

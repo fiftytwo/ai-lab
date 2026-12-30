@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 132" preserveAspectRatio="none" shape-rendering="crispEdges">
+ <defs>
+  <linearGradient id="sky" x2="0" y2="1">
+   <stop stop-color="#123d4a"/><stop offset=".55" stop-color="#18848a"/><stop offset=".88" stop-color="#9be1b4"/>
+  </linearGradient>
+  <path id="pine" d="M0 0h2v4h2v4h2v3H4v2h2v3h2v3H5v2h3v3h2v3H2v6H0v-6h-8v-3h2v-3h3v-2h-3v-3h2v-3h2v-2h-2V8h2V4h2z"/>
+  <path id="star" d="M0 0h1v2h2v1H1v2H0V3h-2V2h2z"/>
+  <g id="coin">
+   <path fill="#824b19" d="M0 1h5v2h2v7H5v2H0v-2h-2V3h2z"/>
+   <path fill="#ffbe16" d="M0 0h5v2h2v6H5v2H0V8h-2V2h2z"/>
+   <path fill="#fff785" d="M0 0h5v1H0v1h-1v5h-1V2h2zM1 3h2v4H1z"/>
+   <path fill="#e9900f" d="M3 3h1v4H3z"/>
+  </g>
+  <pattern id="tiles" width="23" height="15" patternUnits="userSpaceOnUse">
+   <rect width="23" height="15" fill="#126259"/>
+   <path fill="#0b504a" d="M0 3h4V1h6v3h4v5H9v3H3V8H0zM17 0h6v4h-6zM19 10h4v3h-4z"/>
+   <path fill="#218070" d="M4 3h5v2H4zM15 8h4v2h-4z"/>
+  </pattern>
+ </defs>
+ <path fill="url(#sky)" d="M0 0h240v132H0z"/>
+ <g fill="#a2efe2">
+  <use href="#star" x="28" y="34"/><use href="#star" x="200" y="46"/><use href="#star" x="142" y="16"/>
+  <path d="M44 21h1v1h-1zM188 22h1v1h-1zM213 36h1v1h-1zM99 11h1v1h-1zM62 36h1v1h-1zM15 51h1v1h-1zM222 50h1v1h-1z"/>
+ </g>
+ <path fill="#6fd3c5" opacity=".55" d="M0 61h11v-4h11v-4h13v4h6v4h14v3H0zM171 69h15v-3h4v-4h11v-5h14v4h4v5h15v3h6v3h-69z"/>
+ <path fill="#48b7ad" d="M0 77h8v-5h9v-5h10v-7h7v-4h8v5h8v6h6v6h8v5h15v5h19v-7h16v-9h13v-4h7v7h7v6h9v7h12v-8h10v-6h8v-6h5v-7h6v-5h7v6h6v6h9v9h7v6h20v42H0z"/>
+ <path fill="#a2ead6" d="M20 67h7v-7h7v-4h8v5h8v6h-9v-4h-6v4h-4v3h-5v-3zM173 69h7v-6h5v-7h6v-5h7v6h6v6h6v4h-10v-4h-5v-3h-4v6h-7v5h-6v4h-5z"/>
+ <path fill="#218b82" d="M0 70h9v4h13v6h11v6h13v5h20v-6h10v-5h10v5h14v5h9v7h39v-6h26v-8h13v-5h14v-5h9v-4h12v-6h18v54H0z"/>
+ <g fill="#10665e">
+  <use href="#pine" x="8" y="63"/><use href="#pine" x="22" y="75"/><use href="#pine" x="43" y="80"/>
+  <use href="#pine" x="156" y="85"/><use href="#pine" x="182" y="76"/><use href="#pine" x="205" y="65"/><use href="#pine" x="221" y="67"/>
+  <path d="M0 89h31v6h19v3h24v5h52v4h13v-4h28v-5h18v-8h55v33H0z"/>
+ </g>
+ <g fill="#084a45">
+  <use href="#pine" x="2" y="80"/><use href="#pine" x="15" y="85"/><use href="#pine" x="31" y="92"/>
+  <use href="#pine" x="214" y="81"/><use href="#pine" x="231" y="73"/>
+  <path d="M0 107h18v4h25v3h92v-4h10v-3h23v-5h72v16H0z"/>
+ </g>
+ <path fill="url(#tiles)" d="M0 115h240v17H0z"/>
+ <path fill="#60bf47" d="M0 114h240v6H78v2H55v-2H23v3H9v-3H0z"/>
+ <path fill="#c9eb55" d="M0 114h240v3H0zM36 111h2v3h-2zM39 109h2v5h-2zM127 110h2v4h-2zM130 112h3v2h-3z"/>
+ <g transform="translate(49 91)">
+  <path fill="#492c2b" d="M0 6h6v3h3v3h6V0h3v2h3v2h5V2h2V0h2v11h3v5h-4v2h-3v5h-6v-4h-6v4H8v-5H5v-2H2v-4H0z"/>
+  <path fill="#ff8a24" d="M1 7h4v3h3v3h6v-1h2V3h2v1h2v2h7V4h2v8h2v3h-4v2h-3v5h-2v-5H13v4h-3v-4H6v-2H3v-4H1z"/>
+  <path fill="#fff6c2" d="M1 7h4v3h1v2H3v-1H1zM19 11h3v2h6v-1h3v3h-4v2h-6v-2h-2z"/>
+  <path fill="#442933" d="M22 9h2v3h-2zM28 9h1v3h-1zM30 12h3v2h-3z"/>
+  <path fill="#ed4930" d="M11 11h6v3h5v2h-7v-2h-4z"/>
+ </g>
+ <use href="#coin" x="95" y="92"/><use href="#coin" x="112" y="84"/><use href="#coin" x="129" y="92"/>
+ <g fill="#fff6b4"><use href="#star" x="89" y="87"/><use href="#star" x="140" y="89"/></g>
+</svg>

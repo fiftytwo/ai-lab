@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ойын · Локализация Unity на казахский</title>
+<meta name="description" content="Инструмент FIFTYTWO для разработчиков игр. Сверьте переменные, теги и длину перевода в браузере или скачайте ИИ-агента Ойын для TypingMind.">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="oyyn.png">
+<link rel="stylesheet" href="style.css">
+<script src="validator.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="brand" href="../" aria-label="Вернуться в каталог FIFTYTWO AI Lab"><img src="oyyn.png" alt="" width="44" height="44"><strong>Ойын</strong><span>FIFTYTWO AI Lab</span></a>
+  <nav><button id="help">Как пользоваться</button><a class="primary" href="oyyn.json" download="oyyn.json"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Скачать агента<span class="format">JSON</span></a></nav>
+</div></header>
+<main class="wrap">
+  <h1>Локализация Unity <em>на казахский</em></h1>
+  <p class="intro">Сверьте перевод с оригиналом и посмотрите, как строка будет выглядеть в игре.</p>
+  <nav class="tabs" aria-label="Примеры игровых строк">
+    <button data-example="0" aria-pressed="true">Попытки</button>
+    <button data-example="1" aria-pressed="false">Сбор звёзд</button>
+    <button data-example="2" aria-pressed="false">Реплика</button>
+    <button data-example="3" aria-pressed="false">Кнопка</button>
+    <button id="own"><span aria-hidden="true">＋</span> Своя строка</button>
+  </nav>
+  <div class="work">
+    <section class="editor" aria-label="Редактор строк">
+      <div class="line"><label for="source">Оригинал</label><span class="lang">RU / EN</span></div>
+      <textarea id="source" rows="2" maxlength="5000" spellcheck="false" placeholder="Игровой текст на русском или английском"></textarea>
+      <div class="line"><label for="target">Перевод</label><span class="lang" lang="kk">Қазақша</span></div>
+      <textarea id="target" lang="kk" rows="2" maxlength="5000" spellcheck="false" placeholder="Вставьте казахский перевод для проверки"></textarea>
+      <div class="meta">
+        <label>Контекст<input id="context" type="text" maxlength="350" placeholder="Где игрок увидит текст?"></label>
+        <label>Лимит знаков<input id="limit" type="number" min="1" max="10000" step="1" placeholder="Нет"></label>
+      </div>
+      <div class="actions">
+        <button class="accent" id="answer">Применить ответ AlemLLM</button>
+        <button class="secondary" id="copy"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></svg>Копировать перевод</button>
+      </div>
+      <p class="muted" id="hint">В примерах используются сохранённые ответы AlemLLM.</p>
+    </section>
+    <div class="preview">
+      <section class="game" aria-label="Предпросмотр в игре">
+        <div class="hud"><span id="hearts" aria-hidden="true">♥ ♥ ♥</span><span id="gameLabel">Предпросмотр</span></div>
+        <div class="bubble" lang="kk" id="rendered" dir="auto"></div>
+        <label id="numberRow"><span id="token"></span><input type="number" id="number" value="3" min="0" max="999999" aria-label="Значение первой переменной"></label>
+      </section>
+      <section class="report" aria-live="polite" aria-atomic="true">
+        <div class="line"><h2>Проверка строки</h2><span id="total"></span></div>
+        <ul id="issues"></ul>
+      </section>
+    </div>
+  </div>
+  <details id="request">
+    <summary>Перевести свою строку с ИИ</summary>
+    <p>Скачайте <a href="oyyn.json" download="oyyn.json">Ойын для TypingMind</a>. В <a href="https://www.typingmind.com/#agents" target="_blank" rel="noopener noreferrer">TypingMind</a> выберите Agents → ⋯ → Import from JSON. Откройте Chat now и выберите своё подключение <a href="https://plus.alem.ai/services/alem-llm" target="_blank" rel="noopener noreferrer">AlemLLM из AlemPlus</a>.</p>
+    <p>Скопируйте запрос ниже и отправьте его агенту. Для перевода с нуля оставьте поле «Перевод» пустым. Вставьте ответ в это поле, чтобы проверить его.</p>
+    <textarea aria-label="Запрос для агента Ойын" id="payload" readonly rows="3"></textarea>
+    <button class="primary" id="copyRequest">Скопировать запрос</button>
+  </details>
+  <footer><a href="../">← FIFTYTWO AI Lab</a><span>Проверка работает локально. Смысл перевода и размер текста проверьте в игре.</span></footer>
+</main>
+<dialog id="guide" aria-labelledby="guideTitle">
+  <button id="close" aria-label="Закрыть">×</button>
+  <h2 id="guideTitle">Как проверить перевод</h2>
+  <p><b>Попробуйте пример «Попытки».</b> В черновике потеряна часть имени переменной и перепутан закрывающий тег. Нажмите «Применить ответ AlemLLM» и посмотрите, что изменилось.</p>
+  <p><b>Вставьте свою пару строк.</b> Ойын сравнит переменные, разметку и переносы. В счётчике каждая переменная занимает один знак. В предпросмотре можно подставить число вместо первой переменной. Вложенные Smart Strings и ICU требуют ручной проверки.</p>
+  <p><b>Для нового перевода</b> используйте ИИ-агента Ойын в TypingMind со своим подключением к модели. Примеры на странице сохранены во время тестов. Страница не отправляет введённые строки модели.</p>
+  <button class="primary" id="guideNext">Открыть инструкцию по импорту</button>
+</dialog>
+<div id="toast" role="status"></div>
+</body>
+</html>
